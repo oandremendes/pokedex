@@ -1,0 +1,38 @@
+# Definições da voz. Muda os valores e volta a correr o gerar_voz.
+
+[fala]
+# Campos: {nome} (usa a pronúncia), {categoria}, {tipos}, {altura}, {peso}, {numero}, {ficha}
+modelo_frase = "{nome}, o Pokémon {categoria}. {ficha}"
+modelo_sem_categoria = "{nome}. {ficha}"
+
+[motor]
+nome = "chatterbox"            # chatterbox, sopro ou gravado
+amostra = "voz/amostra.wav"    # a tua gravação de referência
+dispositivo = "cuda"           # "cuda" com placa NVIDIA; "cpu" para o Sopro sem placa
+
+[motor.chatterbox]
+modelo = "v3"                  # modelo multilingue geral
+pasta_modelo = ""              # pasta local da variante pt-PT, se a descarregares
+ficheiro_t3 = ""               # nome do .safetensors dentro dessa pasta
+exagero = 0.5                  # mais alto = mais expressivo (e mais rápido)
+cfg = 0.5                      # mais baixo = ritmo mais pausado
+
+[motor.sopro]
+modelo = "samuel-vitorino/sopro-v2-turbo"
+
+[motor.gravado]
+pasta = "voz/gravacoes"        # NNN.wav gravados por ti, um por ficha
+
+[efeitos]
+velocidade = 0.95              # abaixo de 1 = mais lento
+tom_semitons = -2.0            # negativo = mais grave
+anel_hz = 50.0                 # modulação em anel: frequência da vibração
+anel_mistura = 0.2             # 0 desliga; 1 é só efeito
+passa_alto_hz = 300.0
+passa_baixo_hz = 3400.0
+compressao_racio = 4.0
+compressao_limiar_db = -18.0
+bip = true                     # sinal sonoro curto no início e no fim
+bip_hz = 880.0
+bip_ms = 90
+pico_db = -1.0

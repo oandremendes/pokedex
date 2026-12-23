@@ -1,0 +1,64 @@
+[
+  {
+    "id": 1,
+    "nome": "Bulbasaur",
+    "pronuncia": "Bulbassór",
+    "categoria": "Semente",
+    "tipos": [
+      "Planta",
+      "Veneno"
+    ],
+    "altura_m": 0.7,
+    "peso_kg": 6.9,
+    "ficha": "Traz às costas uma semente desde que nasce, e ela cresce com ele. Passa horas ao sol, porque é da luz que a semente tira energia para os dois."
+  },
+  {
+    "id": 4,
+    "nome": "Charmander",
+    "pronuncia": "Tchármander",
+    "categoria": "Lagarto",
+    "tipos": [
+      "Fogo"
+    ],
+    "altura_m": 0.6,
+    "peso_kg": 8.5,
+    "ficha": "A chama na ponta da cauda mostra como ele se sente: arde com força quando está bem e vacila quando está cansado. Prefere sítios quentes e foge da chuva."
+  },
+  {
+    "id": 7,
+    "nome": "Squirtle",
+    "pronuncia": "Scuârtel",
+    "categoria": "Tartaruga Pequena",
+    "tipos": [
+      "Água"
+    ],
+    "altura_m": 0.5,
+    "peso_kg": 9.0,
+    "ficha": "Recolhe-se na carapaça quando se sente ameaçado e, lá de dentro, dispara jatos de água com boa pontaria. A forma arredondada da carapaça ajuda-o a nadar depressa."
+  },
+  {
+    "id": 25,
+    "nome": "Pikachu",
+    "pronuncia": "Picatchu",
+    "categoria": "Rato",
+    "tipos": [
+      "Elétrico"
+    ],
+    "altura_m": 0.4,
+    "peso_kg": 6.0,
+    "ficha": "Guarda eletricidade nas bochechas e descarrega-a quando se assusta ou se zanga. Em grupo, estas descargas podem ser tão fortes como uma trovoada."
+  },
+  {
+    "id": 39,
+    "nome": "Jigglypuff",
+    "pronuncia": "Djíguelipâf",
+    "categoria": "Balão",
+    "tipos": [
+      "Normal",
+      "Fada"
+    ],
+    "altura_m": 0.5,
+    "peso_kg": 5.5,
+    "ficha": "Canta uma melodia tão calma que quem a ouve adormece quase de imediato. Quando se irrita, enche-se de ar como um balão."
+  }
+]

@@ -1,0 +1,9 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+voz/amostra.wav
+voz/gravacoes/
+dados/imagens/*.png
+dados/audio/*.ogg
+testes/
+modelos/
